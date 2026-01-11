@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task Manager API
 
 REST API đơn giản để quản lý tasks, xây dựng với Spring Boot và PostgreSQL.
@@ -115,3 +116,6 @@ updated_at  | timestamp(6) without time zone |           |          |
 ## Author
 
 Can Minh Hien
+=======
+# task-manager-api
+>>>>>>> 70f09ebddeb4529e2970ca3d4e1a25fbb217791b
